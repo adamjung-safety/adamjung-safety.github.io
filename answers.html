@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search practical review questions on industrial safety and certification.">
+  <title>Safety Answer Library | Adam Jung</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="answers.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="monogram" aria-hidden="true">AJ</span><span>Adam Jung</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="answers.html" aria-current="page">Answer Library</a></nav>
+  </div></header>
+  <main id="main" class="wrap library">
+    <header class="library-intro"><p class="eyebrow">Technical reference</p><h1>Safety Answer Library</h1><p>Practical questions and review inputs for machinery, semiconductor equipment and hazardous locations.</p></header>
+    <div class="library-controls" hidden>
+      <label>Search answers<input id="answer-search" type="search" placeholder="Try nameplate, SCCR or ventilation"></label>
+      <label>Topic<select id="answer-topic"><option value="">All topics</option><option>Electrical safety</option><option>Hazardous locations</option><option>Semiconductor safety</option><option>EU machinery</option></select></label>
+    </div>
+    <p id="answer-count" aria-live="polite"></p>
+    <section class="library-grid" aria-label="Technical answers">
+      <details class="library-card" data-topic="Electrical safety"><summary><span class="eyebrow">Electrical safety</span><strong>What should I check before landing two conductors on one terminal?</strong></summary><p class="answer-copy">Review the manufacturer’s instructions and terminal markings for the permitted conductor count, size and type. If the intended termination is outside that configuration, evaluate a suitable distribution block and document its ratings and use in the panel.</p></details>
+      <details class="library-card" data-topic="Electrical safety"><summary><span class="eyebrow">Electrical safety</span><strong>What information helps verify a panel nameplate?</strong></summary><p class="answer-copy">Compare the proposed marking with the model, electrical ratings, SCCR documentation and approved drawings. Track variations by model and confirm any certification mark with the issuing organization before production.</p></details>
+      <details class="library-card" data-topic="Hazardous locations"><summary><span class="eyebrow">Hazardous locations</span><strong>What should I collect for a gas detection review?</strong></summary><p class="answer-copy">Gather the area classification, substances and quantities, potential release points, ventilation design and site requirements. Identify whether detection is part of the electrical protection design, a process safeguard or a site requirement before reviewing alarm and interlock behavior.</p></details>
+      <details class="library-card" data-topic="Semiconductor safety"><summary><span class="eyebrow">Semiconductor safety</span><strong>What supports a ventilation test scenario?</strong></summary><p class="answer-copy">Document the release scenario, the relevant piping layout, pressure and flow limits, and the basis for the selected test condition. Keep the assumptions and their supporting calculations or measurements with the test record.</p></details>
+      <details class="library-card" data-topic="Semiconductor safety"><summary><span class="eyebrow">Semiconductor safety</span><strong>What should I review when an external signal stops equipment?</strong></summary><p class="answer-copy">Identify the hazard and the action the signal initiates. If it forms part of a safety function, trace the path from the input through the final stopping element and document behavior on communication loss, recovery and reset.</p></details>
+      <details class="library-card" data-topic="EU machinery"><summary><span class="eyebrow">EU machinery</span><strong>How should I review existing evidence before updating a declaration?</strong></summary><p class="answer-copy">Match the evidence to the equipment revision, intended use, operating conditions and applicable requirements. Record which items the existing reports cover and which need further review or verification.</p></details>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="index.html">Adam Jung</a><small>© <span data-year></span> Adam Jung · Republic of Korea</small></div></footer>
+</body>
+</html>

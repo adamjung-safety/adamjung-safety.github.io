@@ -1,6 +1,6 @@
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.getElementById('navigation');
-const narrow = matchMedia('(max-width: 800px)');
+const narrow = matchMedia('(max-width: 900px)');
 
 function setMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
